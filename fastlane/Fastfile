@@ -11,7 +11,7 @@ require "shellwords"
 #     box (default in project.yml is a placeholder; users can change it in
 #     Settings → Server)
 #   JOLT_TRUSTED_RELAY_HOSTS — push relay host names the app may register
-#     with, space-separated (empty in project.yml, so no relay is trusted)
+#     with, space-separated; replaces project.yml's relay.joltremote.eu
 #   FASTLANE_RUN_XCODEGEN=1  — run xcodegen before build/screenshots
 #   CHANGELOG — TestFlight notes
 #   VERSION_CODE — CI build number (optional; set CURRENT_PROJECT_VERSION)
@@ -53,9 +53,8 @@ def xcode_api_auth_args
 end
 
 # Build settings that name deployments — the app's out-of-the-box server and
-# the push relays it trusts — so the real hosts live in CI configuration
-# rather than in the source. Each is left out when unset, which keeps
-# project.yml's placeholder.
+# the push relays it trusts — overridable from CI configuration. Each is left
+# out when unset, which keeps project.yml's value.
 DEPLOYMENT_BUILD_SETTINGS = %w[JOLT_DEFAULT_SERVER_URL JOLT_TRUSTED_RELAY_HOSTS].freeze
 
 def deployment_args

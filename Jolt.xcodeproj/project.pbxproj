@@ -1437,7 +1437,7 @@
 				INFOPLIST_FILE = Resources/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				JOLT_DEFAULT_SERVER_URL = "https://jolt.example.com/api/v1";
-				JOLT_TRUSTED_RELAY_HOSTS = "";
+				JOLT_TRUSTED_RELAY_HOSTS = relay.joltremote.eu;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1519,7 +1519,7 @@
 				INFOPLIST_FILE = Resources/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				JOLT_DEFAULT_SERVER_URL = "https://jolt.example.com/api/v1";
-				JOLT_TRUSTED_RELAY_HOSTS = "";
+				JOLT_TRUSTED_RELAY_HOSTS = relay.joltremote.eu;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

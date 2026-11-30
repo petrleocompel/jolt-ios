@@ -53,7 +53,8 @@ can act on it immediately. Poke history is retained for a limited period (90
 days by default) and pending friend requests expire automatically.
 
 **Push relay.** A server without its own Apple credentials can deliver pokes
-through a Jolt push relay. The app then registers with the relay directly: it
+through a Jolt push relay. The app registers only with the public Jolt relay,
+`relay.joltremote.eu`, run by the app's developer. The app then registers with the relay directly: it
 sends the relay this device's APNs token, the app's bundle ID, your server's ID
 and, where the device supports it, an Apple App Attest statement that the
 request comes from a genuine copy of the app. Your server receives the relay's

@@ -42,4 +42,10 @@ final class TrustedRelayHostsTests: XCTestCase {
             XCTAssertFalse(hosts.allows(URL(string: "https://relay.example/")!))
         }
     }
+
+    /// project.yml's list: the public Jolt relay, which the official builds
+    /// and builds from source register with.
+    func testTheBuildTrustsThePublicJoltRelay() {
+        XCTAssertTrue(TrustedRelayHosts.bundled.allows(URL(string: "https://relay.joltremote.eu/")!))
+    }
 }

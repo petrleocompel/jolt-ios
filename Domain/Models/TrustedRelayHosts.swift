@@ -6,8 +6,8 @@ import Foundation
 /// built-in list are used (relay protocol section 8).
 ///
 /// Comes from the `JoltTrustedRelayHosts` Info.plist key, i.e. the
-/// `JOLT_TRUSTED_RELAY_HOSTS` build setting, so the official builds name
-/// their relay in CI configuration rather than in the source.
+/// `JOLT_TRUSTED_RELAY_HOSTS` build setting: the public Jolt relay,
+/// `relay.joltremote.eu`, unless a build replaces the list.
 struct TrustedRelayHosts: Equatable {
     let hosts: Set<String>
 

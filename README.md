@@ -89,8 +89,8 @@ registers its APNs token with the relay, generates a key per server and gives
 the server only the relay's token and that key; pokes travel encrypted, and a
 Notification Service Extension decrypts them before they are shown. The app
 only registers with relays on its built-in list, the space-separated
-`JOLT_TRUSTED_RELAY_HOSTS` build setting, which is empty in `project.yml`: a
-build from source trusts no relay until you set it. **Settings →
+`JOLT_TRUSTED_RELAY_HOSTS` build setting, which `project.yml` sets to the
+public Jolt relay, `relay.joltremote.eu`. **Settings →
 Notifications** shows which way this phone is registered and, for a relay,
 the server's ID.
 

@@ -58,10 +58,10 @@ targets:
         # (fastlane reads JOLT_DEFAULT_SERVER_URL from the environment).
         JOLT_DEFAULT_SERVER_URL: "https://jolt.example.com/api/v1"
         # Push relays the app will register with (Info.plist
-        # JoltTrustedRelayHosts), space-separated host names. Empty here, so a
-        # build from source trusts no relay; release builds set it on the
-        # command line (fastlane reads JOLT_TRUSTED_RELAY_HOSTS).
-        JOLT_TRUSTED_RELAY_HOSTS: ""
+        # JoltTrustedRelayHosts), space-separated host names: the public Jolt
+        # relay. Builds can replace the list on the command line (fastlane
+        # reads JOLT_TRUSTED_RELAY_HOSTS), e.g. to add a test relay.
+        JOLT_TRUSTED_RELAY_HOSTS: "relay.joltremote.eu"
         CODE_SIGN_ENTITLEMENTS: Resources/Jolt.entitlements
         TARGETED_DEVICE_FAMILY: "1,2"
       # aps-environment is $(APS_ENVIRONMENT) in Jolt.entitlements, resolved
