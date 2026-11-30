@@ -12,7 +12,7 @@ live on the device, and let friends poke you from anywhere.
   <img src="docs/screenshot-alarm-edit.png" width="240" alt="New alarm sheet">
 </p>
 
-Website: <https://petrleocompel.github.io/jolt-ios/> · App Store: coming soon
+Website: <https://joltremote.eu/> · App Store: coming soon
 
 Not affiliated with or endorsed by Pavlok Inc. Works with Pavlok 2 and
 Pavlok 3; Shock Clock Max connects but cannot fire a stimulus yet (see
