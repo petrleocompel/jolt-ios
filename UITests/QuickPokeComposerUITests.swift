@@ -163,6 +163,7 @@ final class QuickPokeComposerUITests: XCTestCase {
             password.tap()
             password.typeText(account.password)
             app.buttons["authSubmitButton"].tap()
+            dismissSavePasswordPrompt()
         }
 
         let friendsList = app.descendants(matching: .any)["friendsList"]
@@ -183,6 +184,18 @@ final class QuickPokeComposerUITests: XCTestCase {
         let name = friendCell.staticTexts.firstMatch.label
         XCTAssertFalse(name.isEmpty, "Could not read the friend's display name")
         return name
+    }
+
+    /// After a sign-in, iOS offers to save the password in a sheet of its
+    /// own, outside the app's hierarchy, which covers the tab bar until it
+    /// is answered: a tab tapped meanwhile never changes.
+    @MainActor
+    private func dismissSavePasswordPrompt() {
+        let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        let notNow = springboard.buttons["Not Now"]
+        if notNow.waitForExistence(timeout: 5) {
+            notNow.tap()
+        }
     }
 
     @MainActor
